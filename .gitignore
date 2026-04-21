@@ -1,0 +1,102 @@
+# =========================
+
+# DATASETS & GENERATED DATA
+
+# =========================
+
+data/
+Test/
+test/
+misclassified/
+*.csv
+*.tsv
+
+# =========================
+
+# MODEL FILES (large binaries)
+
+# =========================
+
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# =========================
+
+# PYTHON CACHE
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# =========================
+
+# VIRTUAL ENVIRONMENTS
+
+# =========================
+
+venv/
+env/
+.venv/
+
+# =========================
+
+# LOGS & TEMP FILES
+
+# =========================
+
+logs/
+*.log
+tmp/
+temp/
+
+# =========================
+
+# NOTEBOOK CHECKPOINTS
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# OS FILES
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# IDE / EDITOR FILES
+
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+
+# GENERATED OUTPUTS
+
+# =========================
+
+*.png
+*.jpg
+*.jpeg
+confusion_matrix.png
+
+# =========================
+
+# SECRETS / ENV FILES
+
+# =========================
+
+.env
+.env.*
